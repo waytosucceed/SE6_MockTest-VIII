@@ -1,0 +1,450 @@
+{
+  "heading": "SE6_MockTest-VIII",
+  "topics": [
+    {
+      "heading": "SE6_MockTest-VIII",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": "What number replaces □ in the given mathematical sentence?<br>72 ÷ □ = 36 ÷ 4",
+    "options": [
+      { "text": "2" },
+      { "text": "8" },
+      { "text": "9" },
+      { "text": "36" },
+      { "text": "40" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Alex intended to multiply a number by 25, but accidentally divided by 25 instead.<br>His result was 12.<br>What should the correct answer have been?",
+    "options": [
+      { "text": "144" },
+      { "text": "300" },
+      { "text": "600" },
+      { "text": "750" },
+      { "text": "7500" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 3,
+    "question": "56 − (28 − 14) = (56 − □) − 14<br>Find the missing number.",
+    "options": [
+      { "text": "0" },
+      { "text": "14" },
+      { "text": "28" },
+      { "text": "42" },
+      { "text": "56" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "I am a three-dimensional object.<br>I have 9 edges and 5 faces.<br>Which solid am I?",
+    "options": [
+      { "text": "triangular prism" },
+      { "text": "rectangular prism" },
+      { "text": "square pyramid" },
+      { "text": "triangular pyramid" },
+      { "text": "Pentagonal pyramid" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Liam wants to purchase 4 kg of bird seed.<br>  <img width = '30%' src = './assests/images/1.png' > <br> How much money will he save by buying 2 kg packets instead of 500 g packets?",
+    "options": [
+      { "text": "$1.00" },
+      { "text": "$1.20" },
+      { "text": "$2.40" },
+      { "text": "$3.60" },
+      { "text": "$10.40" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Sophie is travelling to a town that is 30 km away.<br>What speed must she travel at to arrive in 20 minutes?",
+    "options": [
+      { "text": "90 km/h" },
+      { "text": "60 km/h" },
+      { "text": "40 km/h" },
+      { "text": "25 km/h" },
+      { "text": "10 km/h" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "A water container filled completely weighs 8 kg.<br>When it is half full, the total weight is 5 kg.<br>What is the weight of the empty container?",
+    "options": [
+      { "text": "1.5 kg" },
+      { "text": "2 kg" },
+      { "text": "2.5 kg" },
+      { "text": "3 kg" },
+      { "text": "3.5 kg" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "A rectangular hall is 15 m long and 10 m wide. A square carpet covers the maximum possible area of the floor. Find the area of the uncovered part.",
+    "options": [
+      { "text": "25 m²" },
+      { "text": "75 m²" },
+      { "text": "50 m²" },
+      { "text": "100 m²" },
+      { "text": "150 m²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Lucas has a rectangular table as shown below.<br>  <img width = '30%' src = './assests/images/2.png' ><br>He places a tablecloth over it so that it hangs down 25 cm on each side.<br>He wants to sew a decorative ribbon all the way around the edge of the tablecloth.<br>What is the total length of ribbon he needs?",
+    "options": [
+      { "text": "1000 cm" },
+      { "text": "600 cm" },
+      { "text": "700 cm" },
+      { "text": "800 cm" },
+      { "text": "1100 cm" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 10,
+    "question": "One tonne has as many kilograms as one kilogram has grams.<br>A delivery van has a mass of 2.2 tonnes.<br>  <img width = '30%' src = './assests/images/3.png' ><br>Ryan wants to estimate how many Year 6 students would be needed to balance the weight of the van. He uses his own body weight as a reference.<br>Approximately how many students would be required?",
+    "options": [
+      { "text": "about 50" },
+      { "text": "about 200" },
+      { "text": "about 500" },
+      { "text": "about 2000" },
+      { "text": "about 2500" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "A triangle has an area of 64 square centimetres.<br>A larger triangle is formed by increasing all its side lengths to 4 times their original size.<br>What is the area of the larger triangle?",
+    "options": [
+      { "text": "128 square centimetres" },
+      { "text": "256 square centimetres" },
+      { "text": "512 square centimetres" },
+      { "text": "1024 square centimetres" },
+      { "text": "1204 square centimetres" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": "What is the measure of the reflex angle shown in the diagram?<br>  <img width = '40%' src = './assests/images/4.png' >",
+    "options": [
+      { "text": "250°" },
+      { "text": "255°" },
+      { "text": "260°" },
+      { "text": "100°" },
+      { "text": "110°" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": "Emma can complete one painting in 60 minutes.<br>Liam can complete a painting twice as fast.<br>In the studio, there is only one table to paint at so only one person can paint at a time, and it takes 20 minutes to prepare the materials before starting.<br>If they begin at 8:00 am, by what minimum time will Emma have completed 3 paintings and Liam have completed 2 paintings?",
+    "options": [
+      { "text": "2:20 pm" },
+      { "text": "1:00 pm" },
+      { "text": "1:20 pm" },
+      { "text": "2:00 pm" },
+      { "text": "12:20 pm" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 14,
+    "question": "A zookeeper looks after ducks and goats in a pen.<br>There are 48 animals in total, and together they have 144 legs.<br>How many of the animals are goats?",
+    "options": [
+      { "text": "24" },
+      { "text": "16" },
+      { "text": "18" },
+      { "text": "20" },
+      { "text": "22" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": "At a wildlife park in Sydney, animal keepers are organising food supplies for three enclosures.<br>The kangaroo area needs pellets costing $3 per kilogram<br>The wombat area uses pellets costing $7 per kilogram<br>The koala habitat requires special pellets costing $11 per kilogram<br>Over one week, the keepers purchased the same total weight of pellets for each enclosure.<br>The combined cost for the kangaroo and wombat enclosures was $280.<br>What would be the combined cost for the kangaroo and koala enclosures for the same week?",
+    "options": [
+      { "text": "$308" },
+      { "text": "$336" },
+      { "text": "$364" },
+      { "text": "$392" },
+      { "text": "$420" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Noah divides a long fence into 15 equal parts.<br>He paints some sections green, as shown in the diagram.<br>  <img width = '30%' src = './assests/images/13.png' ><br>Then, he paints ",
+      { "fraction": { "whole": "", "numerator": "1", "denominator": "5" } },
+      " of the entire fence yellow.<br>Finally, he paints the remaining sections white.<br>How many sections does he paint white?"
+    ],
+    "options": [
+      { "text": "6" },
+      { "text": "4" },
+      { "text": "3" },
+      { "text": "2" },
+      { "text": "5" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 17,
+    "question": "The symbol ○ always represents the same number and the symbol △ represents another number.<br>If 8 × ○ = 96 and △ + ○ = 35<br>What is △?",
+    "options": [
+      { "text": "11" },
+      { "text": "17" },
+      { "text": "23" },
+      { "text": "27" },
+      { "text": "29" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "A large rectangle has sides 12 cm and 10 cm.<br>Three small rectangles are removed from this large rectangle.<br>This leaves the shaded shape.<br>  <img width = '30%' src = './assests/images/6.png' ><br>What is the perimeter of the shaded shape?",
+    "options": [
+      { "text": "50 cm" },
+      { "text": "52 cm" },
+      { "text": "54 cm" },
+      { "text": "60 cm" },
+      { "text": "68cm" }
+    ],
+    "answer": 1
+  }
+,
+
+  {
+  "questionNo": 19,
+  "question": [
+    "Lucas bought 6 pizzas to share with Ava, Noah, and Mia.<br>Ava ate ",
+    { "fraction": { "whole": "", "numerator": "4", "denominator": "5" } },
+    " of a pizza<br>Noah ate ",
+    { "fraction": { "whole": "", "numerator": "7", "denominator": "5" } },
+    " of a pizza<br>Mia ate ",
+    { "fraction": { "whole": "", "numerator": "3", "denominator": "5" } },
+    " of a pizza<br>Lucas ate all the remaining pizza.<br>How much more pizza did Lucas eat than Ava?"
+  ],
+  "options": [
+    { "fraction": { "whole": "", "numerator": "6", "denominator": "5" } },
+    { "fraction": { "whole": "", "numerator": "8", "denominator": "5" } },
+    { "fraction": { "whole": "1", "numerator": "2", "denominator": "5" } },
+    { "fraction": { "whole": "2", "numerator": "1", "denominator": "5" } },
+    { "fraction": { "whole": "2", "numerator": "2", "denominator": "5" } }
+  ],
+  "answer": 4
+},
+  {
+    "questionNo": 20,
+    "question": "A group of 60 students were asked how many books they read last month.<br>It’s known that twice as many students read 3 books as those who read 2.<br>  <img width = '40%' src = './assests/images/8.png' ><br>How many students read 3 books?",
+    "options": [
+      { "text": "6" },
+      { "text": "16" },
+      { "text": "10" },
+      { "text": "12" },
+      { "text": "8" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "In a raffle draw, tickets numbered consecutively from 101 through 350 are placed in a box.<br>What is the probability that a ticket selected at random will have a hundreds digit other than 2?",
+    "options": [
+      { "text": "0.6" },
+      { "text": "0.5" },
+      { "text": "0.4" },
+      { "text": "0.3" },
+      { "text": "0.2" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "A worker at a grocery store stacks cans in a pattern like this:<br>  <img width = '35%' src = './assests/images/9.png' ><br>How many cans are needed to make a stack 6 cans high?",
+    "options": [
+      { "text": "15" },
+      { "text": "20" },
+      { "text": "25" },
+      { "text": "31" },
+      { "text": "36" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 23,
+    "question": "At a grocery store, bananas can be bought in three different ways:<br>  <img width = '40%' src = './assests/images/12.png' ><br>1 banana for $0.50<br>A bunch of 6 bananas for $2.40<br>A crate of 20 bananas for $7.00<br>Maya has $20. What is the maximum number of bananas she can buy?",
+    "options": [
+      { "text": "52" },
+      { "text": "54" },
+      { "text": "58" },
+      { "text": "62" },
+      { "text": "66" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "A ribbon is cut into three sections.<br>The longest section is twice the length of the shortest section.<br>The middle section is 10 cm longer than the shortest section.<br>The total length of the ribbon is 90 cm.<br>What is the length of the shortest section?",
+    "options": [
+      { "text": "15 cm" },
+      { "text": "18 cm" },
+      { "text": "20 cm" },
+      { "text": "22 cm" },
+      { "text": "24 cm" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 25,
+    "question": "Each grid square on this map measures 1 cm × 1 cm.<br>On the map, 1 cm represents 3 kilometres in real life.<br>  <img width = '30%' src = './assests/images/14.png' ><br>The distance on the map from A to B is approximately 2 cm.<br>What is the distance from X to Z if we go through the given route?",
+    "options": [
+      { "text": "About 4 km" },
+      { "text": "About 6 km" },
+      { "text": "About 10 km" },
+      { "text": "About 13 km" },
+      { "text": "About 30 km" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 26,
+    "question": "A storage container can hold 5 kg of sand. It is filled in three steps:<br>First, 30% of the container is filled.<br>Then, 40% of the remaining space is filled.<br>Finally, the rest of the container is filled.<br>How many kilograms of sand are added in the final step?",
+    "options": [
+      { "text": "1.2 kg" },
+      { "text": "1.5 kg" },
+      { "text": "1.8 kg" },
+      { "text": "2.0 kg" },
+      { "text": "2.1 kg" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 27,
+    "question": "Various floor designs can be created using these three types of tiles.<br>  <img width = '30%' src = './assests/images/16.png' ><br>Below are two examples of 3 × 3 layouts made with these tiles.<br>  <img width = '30%' src = './assests/images/17.png' ><br>Which of the following designs cannot be formed?",
+    "options": [
+      { "text": "a 2 × 3 layout using only three rectangular tiles" },
+      { "text": "a 3 × 4 layout using two large square tiles and two rectangular tiles" },
+      { "text": "a 3 × 3 layout using two large square tiles and one small square tile" },
+      { "text": "a 3 × 3 layout using one small square tile, one large square tile, and two rectangular tiles" },
+      { "text": "all of there" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 28,
+    "question": "Sophia lives exactly 12 kilometres from her school in suburban Adelaide.<ul><li>When she walks, her average speed is 4 km/h</li><li>When she cycles, her average speed is 12 km/h</li></ul>How many minutes does Sophia save by cycling instead of walking?",
+    "options": [
+      { "text": "1 minute" },
+      { "text": "100 minutes" },
+      { "text": "110 minutes" },
+      { "text": "120 minutes" },
+      { "text": "12 minutes" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 29,
+    "question": "The numbers arranged in the boxes follow a specific rule.<br>Some values are missing and need to be determined.<br>  <img width = '30%' src = './assests/images/19.png' ><br>Find the value of A.",
+    "options": [
+      { "text": "34" },
+      { "text": "26" },
+      { "text": "18" },
+      { "text": "15" },
+      { "text": "10" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 30,
+    "question": "A chess competition has 4 players. Each player must compete against every other player exactly once. The organizer has set up two chess tables in the hall. Each game lasts 15 minutes, and there is a 5-minute interval before the next round begins. If the organizer schedules matches as efficiently as possible, what is the minimum total time needed to complete the tournament?",
+    "options": [
+      { "text": "55 minutes" },
+      { "text": "1 hour" },
+      { "text": "1 hour 15 minutes" },
+      { "text": "1 hour 35 minutes" },
+      { "text": "1 hour 55 minutes" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 31,
+    "question": "The figures below follow a pattern.<br>  <img width = '35%' src = './assests/images/20.png' ><br>What is the rule used to create the next shape in the pattern?",
+    "options": [
+      { "text": "Rotate the shape 36° clockwise" },
+      { "text": "Rotate the shape 45° clockwise" },
+      { "text": "Rotate the shape 60° anticlockwise" },
+      { "text": "Rotate the shape 36° anticlockwise" },
+      { "text": "Rotate the shape 60° clockwise" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 32,
+    "question": "Ethan has 5 different shirts and 2 different pairs of trousers.<br>Maya has 3 different shirts and 4 different pairs of trousers.<br>Each person creates an outfit by choosing 1 shirt and 1 pair of trousers.<br>Who has more outfit combinations, and by how many?",
+    "options": [
+      { "text": "Ethan has 1 more outfit than Maya" },
+      { "text": "Maya has 2 more outfits than Ethan" },
+      { "text": "Ethan has 2 more outfits than Maya" },
+      { "text": "They have the same number of outfits" },
+      { "text": "Maya has 1 more outfit than Ethan" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 33,
+    "question": "In a 6 × 6 grid design, three different types of tiles are arranged in a balanced and repeating pattern to completely cover the square.<br>A partially finished version of this pattern is shown.<br>  <img width = '20%' src = './assests/images/21.png' ><br>Which tiles are needed to complete the pattern?",
+    "options": [
+      { "text": "one small square tile and two rectangular tiles" },
+      { "text": "one small square tile, one large square tile and one rectangular tile" },
+      { "text": "one small square tile, one large square tile and two rectangular tiles" },
+      { "text": "two small square tiles, one large square tile and one rectangular tile" },
+      { "text": "two small square tiles and two rectangular tile" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 34,
+    "question": [
+      "The Gold Coast Council is filling a large public swimming pool.<br>Pipe X can fill the pool in 8 hours<br>Pipe Y can fill the pool in 12 hours<br>Both pipes are turned on together. After 3 hours, Pipe X is switched off for maintenance, while Pipe Y continues alone.<br>How much extra time will Pipe Y need to finish filling the pool?"
+    ],
+    "options": [
+      { "text": "3 hours 30 minutes" },
+      { "text": "4 hours 00 minutes" },
+      { "text": "5 hours 30 minutes" },
+      { "text": "5 hours 00 minutes" },
+      { "text": "4 hours 30 minutes" }
+    ],
+    "answer": 4
+  },
+  {
+    "questionNo": 35,
+    "question": "Riya is a delivery driver who travels between five towns shown on a map.<br>The distances between the towns are given in kilometres.<br>On average, Riya travels 4 kilometres every 6 minutes, and each time she stops to pick up or drop off a package, it takes an additional 5 minutes.<br>  <img width = '35%' src = './assests/images/24.png' ><br>On Tuesday, Riya starts from Lento, travels to Karra to collect a parcel, then goes to Vilo to deliver it, and finally returns to Lento using the shortest route.<br>What is the minimum time this trip will take?",
+    "options": [
+      { "text": "1 hour and 36 mins" },
+      { "text": "1 hours and 41 mins" },
+      { "text": "1 hour and 1 min" },
+      { "text": "1 hour and 31 mins" },
+      { "text": "1 hour and 21 mins" }
+    ],
+    "answer": 3
+  }
+
+
+      ]
+      
+    }
+  ]
+}
